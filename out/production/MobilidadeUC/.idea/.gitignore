@@ -1,0 +1,18 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# IntelliJ/Java/Kotlin specific files to ignore
+# Ficheiros e pastas geradas por compilação (classes compiladas, etc.)
+/out/
+# Pastas de cache e configurações temporárias do IntelliJ (Muito importante)
+.idea/
+# Ficheiros de log e ficheiros de artefactos
+*.log
+*.iml
+/artifacts/
