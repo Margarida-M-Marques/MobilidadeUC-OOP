@@ -8,7 +8,7 @@ O objetivo principal deste trabalho foi consolidar os conceitos de programação
 
 ## 🛠️ Funcionalidades Principais
 * **Gestão de Utilizadores:** Diferenciação entre estudantes e funcionários (Docentes e Não Docentes).
-* **Gestão de Frota:** Suporte para bicicletas (individuais/duplas), trotinetes (com/sem LCD) e e-bikes (bateria fixa/removível).
+* **Gestão de Frota:** Bicicletas (individuais/duplas), trotinetes (com/sem LCD) e e-bikes (bateria fixa/removível).
 * **Cálculo de Custo:** Sistema dinâmico que aplica preços distintos por tipo de utilizador e veículo.
 * **Persistência de Dados:**
     * Carregamento de utilizadores e veículos a partir dos ficheiros de texto (`.txt`).
